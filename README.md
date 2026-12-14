@@ -7,6 +7,7 @@ Each device has eight wells, with one fly per well. When a fly touches the liqui
 The signal reports contact with the food, not the volume swallowed.
 
 Where to find things
+
 Step,	What you need,	Where it is
 1. Make the parts	CAD files, circuit board files, parts list	Fabrication
 2. Assemble the device,	Assembly diagram and assembly guide,	This repository
