@@ -32,5 +32,8 @@ FLIXA and FLIEA are earlier names for this device. FLIXA still appears on the pr
 
 Full citation details will be added on publication.
 
+A full video walkthrough of the system regarding construction and assembly, fine-tuning, troubleshooting, device cleaning, and fly loading and unloading is available here:
+https://youtu.be/eCyWDmSdrSM
+
 Contact
 Please contact the corresponding author, Aurelio Galli, Department of Surgery, University of Alabama at Birmingham.
